@@ -1,0 +1,9 @@
+Films from Lichfield Radio Observatory - V1.0 BETA, 28 December 2026
+Author: Andrew Thornett, astronomy.me.uk
+
+These films and the programs in them are amateur work and are permanently in BETA. They may contain mistakes.
+There are no guarantees of any kind: not that the results are right, not that a program works, and not of security.
+No liability is accepted for any damage or loss, however caused. Use them at your own risk.
+Several films show neural networks trained on limited data from one small station. Their results are approximations,
+not an authoritative account.
+Please report problems to contact@astronomy.me.uk

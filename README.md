@@ -1,6 +1,6 @@
 # Films from Lichfield Radio Observatory
 
-**Page V1.2 BETA (31 December 2026)** · 46 films, the same as in V1.1 (28 December 2026)
+**Page V1.3 BETA (31 December 2026)** · 46 films, two of them corrected since 28 December 2026
 
 What one amateur radio observatory has measured, and the free programs that were written to do it: cosmic-ray muons, radio echoes of meteors, solar flares, the Earth's magnetic field, and the hydrogen of the Milky Way.
 
@@ -16,28 +16,17 @@ To watch a film, download it. To have captions, put the `.srt` file in the same 
 
 ## The big picture
 
-> [!IMPORTANT]
-> **Some Galaxy figures in two of these films are withdrawn** (notice of 31 December 2026). Please don't use:
->
-> - the thickness of the hydrogen layer ("about 1,400 light years" near the Sun), or how it grows outwards
-> - the bend of the disc by "about 1,000 light years"
-> - the speed of the gas beyond the Sun's orbit (only in *The Science*)
->
-> They are in *The Universe, from Lichfield* V1.6, from 13:18 to 13:54, and in part 2 of *The Science* V1.8, from 8:18 to 8:55 and from 9:23 to 10:09.
->
-> Our model of the Galaxy followed the telescope's wide beam too coarsely, and its fits were stopped too early. With both put right, very different galaxies match our recordings about equally well. So the recordings measure none of these things, although the films say that "the shape is right". The films' picture of the whole Galaxy comes from the same model: treat it as a sketch, not a map.
->
-> Professional surveys do show that the Milky Way bends and gets thicker towards its edge. The page of 1420MHz Neural Studio says [what our recordings don't measure, and what they do show](https://github.com/Lichfield-Radio-Observatory/1420MHz-Neural-Studio#what-is-not-measured).
-
 | Film | About | Length | Size | Download |
 |---|---|---|---|---|
-| **The Universe, from Lichfield** V1.6 | One model of the universe, from the back door to the edge of the Milky Way, built from the recordings of the observatory: muons, meteors, solar flares, the magnetic field and hydrogen | 19:05 | 1,507 MB | [film](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/The_Universe_from_Lichfield_PUBLIC_SAFE_V1.6_251226.mp4) · [captions](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/The_Universe_from_Lichfield_PUBLIC_SAFE_V1.6_251226.srt) |
-| **The Universe, from Lichfield: The Science, part 1** V1.8 | How each result was measured and tested: the model, muons, meteors, and the ionosphere | 16:13 | 1,046 MB | [film](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/The_Universe_from_Lichfield_The_Science_PUBLIC_SAFE_V1.8_251226_Part1of2.mp4) · [captions](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/The_Universe_from_Lichfield_The_Science_PUBLIC_SAFE_V1.8_251226_Part1of2.srt) |
-| **The Universe, from Lichfield: The Science, part 2** V1.8 | One Sun and many instruments, what didn't work, the gas between the stars, two clocks, and the model as a whole | 17:02 | 1,230 MB | [film](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/The_Universe_from_Lichfield_The_Science_PUBLIC_SAFE_V1.8_251226_Part2of2.mp4) · [captions](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/The_Universe_from_Lichfield_The_Science_PUBLIC_SAFE_V1.8_251226_Part2of2.srt) |
+| **The Universe, from Lichfield** V1.7 | One model of the universe, from the back door to the Milky Way, built from the recordings of the observatory: muons, meteors, solar flares, the magnetic field and hydrogen | 19:05 | 1,416 MB | [film](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/The_Universe_from_Lichfield_PUBLIC_SAFE_V1.7_311226.mp4) · [captions](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/The_Universe_from_Lichfield_PUBLIC_SAFE_V1.7_311226.srt) |
+| **The Universe, from Lichfield: The Science, part 1** V1.9 | How each result was measured and tested: the model, muons, meteors, and the ionosphere | 16:14 | 1,046 MB | [film](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/The_Universe_from_Lichfield_The_Science_PUBLIC_SAFE_V1.9_311226_Part1of2.mp4) · [captions](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/The_Universe_from_Lichfield_The_Science_PUBLIC_SAFE_V1.9_311226_Part1of2.srt) |
+| **The Universe, from Lichfield: The Science, part 2** V1.9 | One Sun and many instruments, what didn't work, the gas between the stars, two clocks, and the model as a whole | 17:02 | 1,129 MB | [film](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/The_Universe_from_Lichfield_The_Science_PUBLIC_SAFE_V1.9_311226_Part2of2.mp4) · [captions](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/The_Universe_from_Lichfield_The_Science_PUBLIC_SAFE_V1.9_311226_Part2of2.srt) |
 | **The Fuzzy Universe, from Lichfield** V1.2 | The same measurements in a model where every number is a fuzzy number, so that it always says how sure it is | 9:36 | 544 MB | [film](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/The_Fuzzy_Universe_from_Lichfield_LICHFIELD_ONLY_V1.2_261226.mp4) · [captions](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/The_Fuzzy_Universe_from_Lichfield_LICHFIELD_ONLY_V1.2_261226.srt) |
 | **Listening to Meteors** V1.2 | More than two years of radio echoes from meteors, heard, counted, turned round in 3D and traced back to their comets | 10:52 | 317 MB | [film](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/Listening_to_Meteors_V1.2_281226.mp4) · [captions](https://github.com/Lichfield-Radio-Observatory/LRO-Videos/releases/download/v1.1-281226/Listening_to_Meteors_V1.2_281226.srt) |
 
 *The Science* is one film of 33 minutes. It is in two parts here because GitHub takes no file over 2 GB. Nothing is left out.
+
+**Corrected on 31 December 2026:** *The Universe, from Lichfield* (now V1.7) and *The Science* (now V1.9). The earlier versions gave a thickness and a bend for the hydrogen layer of the Milky Way, and *The Science* also gave the speed of the gas beyond the Sun's orbit. Our recordings can't measure any of these, so those figures are withdrawn. The new films show what the recordings do pin down, and take the bend and the thickness from professional surveys. If you have an earlier version, please use the new one instead. The page of 1420MHz Neural Studio says [what our recordings don't measure, and what they do show](https://github.com/Lichfield-Radio-Observatory/1420MHz-Neural-Studio#what-is-not-measured).
 
 ## Results: what the instruments found
 
@@ -105,6 +94,7 @@ A demonstration film of VLF SID Neural Studio is on [that program's own page](ht
 ## Good to know
 
 - **A film shows the version of the program in its title.** Many programs are newer now, and faults that a film mentions may have been corrected since. Use the newest version from the program's own page.
+- **1420MHz Neural Studio V1.2 (the tour):** the model of the Galaxy that this film shows has been withdrawn. The film says itself that the model turns too fast far out, and that its gas layer is too thick. The bend of the disc (at 5:54) doesn't hold either, nor does "about a tenth" of the disc measured well (at 6:07): it is about 4 percent. V1.4 and later have a corrected model.
 - **Tweako Pico V3.9:** some results of that version were wrong, and are corrected in V4.0 and later. The program's page says which.
 
 ## The programs

@@ -1,6 +1,6 @@
 # Films from Lichfield Radio Observatory
 
-**V1.1 BETA (28 December 2026)** · 46 films
+**Page V1.2 BETA (31 December 2026)** · 46 films, the same as in V1.1 (28 December 2026)
 
 What one amateur radio observatory has measured, and the free programs that were written to do it: cosmic-ray muons, radio echoes of meteors, solar flares, the Earth's magnetic field, and the hydrogen of the Milky Way.
 
@@ -15,6 +15,19 @@ Author: Andrew Thornett, with the assistance of Claude AI (Anthropic) · Website
 To watch a film, download it. To have captions, put the `.srt` file in the same folder. Every film is in English, with synthetic voices.
 
 ## The big picture
+
+> [!IMPORTANT]
+> **Some Galaxy figures in two of these films are withdrawn** (notice of 31 December 2026). Please don't use:
+>
+> - the thickness of the hydrogen layer ("about 1,400 light years" near the Sun), or how it grows outwards
+> - the bend of the disc by "about 1,000 light years"
+> - the speed of the gas beyond the Sun's orbit (only in *The Science*)
+>
+> They are in *The Universe, from Lichfield* V1.6, from 13:18 to 13:54, and in part 2 of *The Science* V1.8, from 8:18 to 8:55 and from 9:23 to 10:09.
+>
+> Our model of the Galaxy followed the telescope's wide beam too coarsely, and its fits were stopped too early. With both put right, very different galaxies match our recordings about equally well. So the recordings measure none of these things, although the films say that "the shape is right". The films' picture of the whole Galaxy comes from the same model: treat it as a sketch, not a map.
+>
+> Professional surveys do show that the Milky Way bends and gets thicker towards its edge. The page of 1420MHz Neural Studio says [what our recordings don't measure, and what they do show](https://github.com/Lichfield-Radio-Observatory/1420MHz-Neural-Studio#what-is-not-measured).
 
 | Film | About | Length | Size | Download |
 |---|---|---|---|---|
